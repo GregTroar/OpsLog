@@ -1,6 +1,6 @@
 # OpsLog
 
-<a href="https://discord.gg/RJK7W7ze7" target="_blank">
+<a href="https://discord.gg/abd8V8XQGb" target="_blank">
   <img src="https://img.shields.io/badge/Discord-Rejoindre%20le%20serveur-5865F2?logo=discord&logoColor=white" alt="Rejoindre notre Discord" />
 </a>
 <a href="https://github.com/GregTroar/OpsLog/wiki/Home-fr" target="_blank">
@@ -20,7 +20,7 @@
 > | **La radio** | [Pilotage CAT](https://github.com/GregTroar/OpsLog/wiki/CAT-Control-fr) · [FlexRadio](https://github.com/GregTroar/OpsLog/wiki/FlexRadio-fr) · [Icom](https://github.com/GregTroar/OpsLog/wiki/Icom-fr) · [Yaesu](https://github.com/GregTroar/OpsLog/wiki/Yaesu-fr) · [Kenwood et Xiegu](https://github.com/GregTroar/OpsLog/wiki/Kenwood-and-Xiegu-fr) · [Station distante](https://github.com/GregTroar/OpsLog/wiki/Remote-Station-fr) |
 > | **Le trafic** | [Cluster DX et spots](https://github.com/GregTroar/OpsLog/wiki/DX-Cluster-and-Spots-fr) · [Modes numériques](https://github.com/GregTroar/OpsLog/wiki/Digital-Modes-and-GridTracker-fr) · [Contest](https://github.com/GregTroar/OpsLog/wiki/Contest-Logging-fr) · [Cartes et antennes](https://github.com/GregTroar/OpsLog/wiki/Maps-and-Antennas-fr) · [Amplis et commutateurs](https://github.com/GregTroar/OpsLog/wiki/Amplifiers-and-Switches-fr) · [Audio et manipulateurs](https://github.com/GregTroar/OpsLog/wiki/Audio-and-Keyers-fr) |
 > | **Le journal** | [Bases du log](https://github.com/GregTroar/OpsLog/wiki/Logging-Basics-fr) · [Import/export ADIF](https://github.com/GregTroar/OpsLog/wiki/Import-and-Export-ADIF-fr) · [Diplômes](https://github.com/GregTroar/OpsLog/wiki/Awards-fr) · [Gestion des QSL](https://github.com/GregTroar/OpsLog/wiki/QSL-Management-fr) · [Profils et bases](https://github.com/GregTroar/OpsLog/wiki/Profiles-and-Databases-fr) |
-> | **Quand ça coince** | [Dépannage](https://github.com/GregTroar/OpsLog/wiki/Troubleshooting-fr) · [le Discord](https://discord.gg/RJK7W7ze7) |
+> | **Quand ça coince** | [Dépannage](https://github.com/GregTroar/OpsLog/wiki/Troubleshooting-fr) · [le Discord](https://discord.gg/abd8V8XQGb) |
 >
 > 🇬🇧 **[The same in English](https://github.com/GregTroar/OpsLog/wiki)**
 
@@ -168,9 +168,6 @@ RS-BA1 :
 - **Double afficheur VFO** (MAIN / SUB) avec la grande fréquence tabulaire, le
   badge de mode, la bande et l'offset RIT/ΔTX, et une **rangée de boutons de
   mode** (SSB / CW / RTTY / PSK / AM / FM).
-- **Scope de spectre + waterfall** (panadapter) : ON/OFF, CTR/FIX, double-clic
-  pour accorder, et boutons **◀ ⊙ ▶** pour centrer le scope sur la fréquence
-  actuelle (±50 kHz) et le décaler à gauche/droite.
 - **Mesures en direct** toujours visibles : S-mètre (clic → remplir le RST),
   puissance en watts, ROS.
 - **DSP réception :** gain AF / RF, squelch, AGC, préampli, atténuateur, filtre
@@ -179,9 +176,9 @@ RS-BA1 :
 - **Passe-bande / notch :** Twin PBT (intérieur / extérieur), notch manuel +
   position.
 - **Émission :** puissance RF, MOX, TUNE, **split avec offset automatique**
-  (+5 kHz en SSB, +1 kHz en CW), et moniteur. **En phonie seulement** : gain
-  micro, processeur de parole, VOX (+ gain + anti-VOX). Les commandes qui ne
-  s'appliquent pas au mode courant sont masquées automatiquement.
+  (+5 kHz en SSB, +1 kHz en CW), moniteur, gain micro et compresseur côte à
+  côte, et — **en phonie seulement** — le VOX (+ gain + anti-VOX). Les commandes
+  qui ne s'appliquent pas au mode courant sont masquées automatiquement.
 - **Bandes & antenne :** boutons de bande en un clic et sélection ANT1/ANT2.
 - **Clarificateurs :** RIT et ΔTX avec accord molette / ± (Ctrl+←/→ décale le
   RIT).

@@ -1,13 +1,11 @@
 # OpsLog
 
-<a href="https://discord.gg/RJK7W7ze7" target="_blank">
+<a href="https://discord.gg/abd8V8XQGb" target="_blank">
   <img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Join our Discord" />
 </a>
 <a href="https://github.com/GregTroar/OpsLog/wiki" target="_blank">
   <img src="https://img.shields.io/badge/Manual-Read%20the%20Wiki-0A7CFF?logo=readthedocs&logoColor=white" alt="Read the manual" />
 </a>
-
-![Latest release downloads](https://img.shields.io/github/downloads/GregTroar/OpsLog/latest/total?logo=github&label=latest%20release)
 
 > # 📖 Looking for the manual?
 >
@@ -22,7 +20,7 @@
 > | **The radio** | [CAT Control](https://github.com/GregTroar/OpsLog/wiki/CAT-Control) · [FlexRadio](https://github.com/GregTroar/OpsLog/wiki/FlexRadio) · [Icom](https://github.com/GregTroar/OpsLog/wiki/Icom) · [Yaesu](https://github.com/GregTroar/OpsLog/wiki/Yaesu) · [Kenwood & Xiegu](https://github.com/GregTroar/OpsLog/wiki/Kenwood-and-Xiegu) · [Remote Station](https://github.com/GregTroar/OpsLog/wiki/Remote-Station) |
 > | **Operating** | [DX Cluster & spots](https://github.com/GregTroar/OpsLog/wiki/DX-Cluster-and-Spots) · [Digital modes](https://github.com/GregTroar/OpsLog/wiki/Digital-Modes-and-GridTracker) · [Contest](https://github.com/GregTroar/OpsLog/wiki/Contest-Logging) · [Maps & antennas](https://github.com/GregTroar/OpsLog/wiki/Maps-and-Antennas) · [Amplifiers & switches](https://github.com/GregTroar/OpsLog/wiki/Amplifiers-and-Switches) · [Audio & keyers](https://github.com/GregTroar/OpsLog/wiki/Audio-and-Keyers) |
 > | **The log** | [Logging basics](https://github.com/GregTroar/OpsLog/wiki/Logging-Basics) · [ADIF import/export](https://github.com/GregTroar/OpsLog/wiki/Import-and-Export-ADIF) · [Awards](https://github.com/GregTroar/OpsLog/wiki/Awards) · [QSL management](https://github.com/GregTroar/OpsLog/wiki/QSL-Management) · [Profiles & databases](https://github.com/GregTroar/OpsLog/wiki/Profiles-and-Databases) |
-> | **When it misbehaves** | [Troubleshooting](https://github.com/GregTroar/OpsLog/wiki/Troubleshooting) · [the Discord](https://discord.gg/RJK7W7ze7) |
+> | **When it misbehaves** | [Troubleshooting](https://github.com/GregTroar/OpsLog/wiki/Troubleshooting) · [the Discord](https://discord.gg/abd8V8XQGb) |
 >
 > 🇫🇷 **[La même chose en français](https://github.com/GregTroar/OpsLog/wiki/Home-fr)**
 
@@ -202,17 +200,14 @@ Shown when the CAT backend is Icom (USB or network). A full RS-BA1-style console
 - **Twin VFO readout** (MAIN / SUB) with the big tabular frequency, mode badge,
   band and RIT/ΔTX offset, and a **mode-button row** (SSB / CW / RTTY / PSK /
   AM / FM).
-- **Spectrum scope + waterfall** (panadapter): ON/OFF, CTR/FIX, double-click to
-  tune, and **◀ ⊙ ▶** buttons to centre the scope on the current frequency
-  (±50 kHz) and pan left/right.
 - **Live meters** always visible: S-meter (click → fill RST), power in watts, SWR.
 - **Receive DSP:** AF / RF gain, squelch, AGC, preamp, attenuator, filter
   (FIL1/2/3), NB, NR, ANF and — **on CW only** — the **APF** (audio peak filter).
 - **Passband / notch:** Twin PBT (inner / outer), manual notch + position.
 - **Transmit:** RF power, MOX, TUNE, **split with an automatic offset**
-  (+5 kHz on SSB, +1 kHz on CW), and monitor. On **voice modes only**: mic gain,
-  speech compressor, VOX (+ gain + anti-VOX). Controls that don't apply to the
-  current mode are hidden automatically.
+  (+5 kHz on SSB, +1 kHz on CW), monitor, mic gain and the speech compressor
+  side by side, and — on **voice modes only** — VOX (+ gain + anti-VOX).
+  Controls that don't apply to the current mode are hidden automatically.
 - **Bands & antenna:** one-touch band buttons and ANT1/ANT2 selection.
 - **Clarifiers:** RIT and ΔTX with wheel / ± tuning (Ctrl+←/→ nudges RIT).
 - **Power ON / OFF** buttons (manual by design — the app never wakes the rig on
